@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог модов сборки для Minecraft 1.21.1: версии, источники и прямые ссылки на проекты.">
+  <meta name="theme-color" content="#0d1b2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Список модов сборки — Minecraft 1.21.1">
+  <meta property="og:description" content="Удобный поиск по всем модам сборки, их версиям и источникам.">
+  <title>Список модов сборки — Minecraft 1.21.1</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#catalog">Перейти к списку модов</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="В начало страницы">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 3 36 11.5v17L20 37 4 28.5v-17L20 3Z" fill="currentColor" opacity=".16"/>
+          <path d="m20 3 16 8.5L20 20 4 11.5 20 3Z" fill="currentColor"/>
+          <path d="M4 11.5 20 20v17L4 28.5v-17Z" fill="currentColor" opacity=".58"/>
+          <path d="m36 11.5-16 8.5v17l16-8.5v-17Z" fill="currentColor" opacity=".34"/>
+        </svg>
+        <span class="brand-text">
+          <strong>MOD MANIFEST</strong>
+          <small>Minecraft <span data-mc-version>1.21.1</span></small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Список модов</a>
+        <a class="source-link" href="./MOD_LIST.md" target="_blank" rel="noopener noreferrer">
+          MOD_LIST.md
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <div class="version-chip">
+          <span class="status-dot" aria-hidden="true"></span>
+          Сборка для Minecraft <span data-mc-version>1.21.1</span>
+        </div>
+        <h1 id="page-title">Моды, из которых <em>собран мир.</em></h1>
+        <p class="hero-lead">Все активные моды в одном месте — с точными версиями, источниками и прямыми ссылками на страницы проектов.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalog">
+            Найти мод
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <a class="button button-ghost" href="./MOD_LIST.md" target="_blank" rel="noopener noreferrer">
+            Исходный список
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-outer"></div>
+        <div class="orbit orbit-inner"></div>
+        <svg class="voxel-art" viewBox="0 0 420 380">
+          <defs>
+            <linearGradient id="topGrass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#9be4ff"/>
+              <stop offset="1" stop-color="#48b8eb"/>
+            </linearGradient>
+            <linearGradient id="leftSide" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3b6c8f"/>
+              <stop offset="1" stop-color="#1d3b57"/>
+            </linearGradient>
+            <linearGradient id="rightSide" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2d587a"/>
+              <stop offset="1" stop-color="#172f45"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="210" cy="327" rx="124" ry="20" fill="#06111d" opacity=".55"/>
+          <g class="cube-group">
+            <path d="M210 54 348 132 210 210 72 132 210 54Z" fill="url(#topGrass)"/>
+            <path d="M72 132 210 210v116L72 248V132Z" fill="url(#leftSide)"/>
+            <path d="M348 132 210 210v116l138-78V132Z" fill="url(#rightSide)"/>
+            <path d="m72 132 138 78v30L72 162v-30ZM348 132 210 210v30l138-78v-30Z" fill="#4e9cc7" opacity=".75"/>
+            <path d="m210 54 138 78-138 78-138-78L210 54Z" fill="none" stroke="#d6f5ff" stroke-opacity=".35" stroke-width="2"/>
+            <path d="M210 210v116" stroke="#102b42" stroke-width="2" stroke-opacity=".7"/>
+            <g fill="#b6eeff" opacity=".22">
+              <path d="m114 114 26-15 26 15-26 15zM176 78l26-15 26 15-26 15zM238 78l26-15 26 15-26 15zM238 120l26-15 26 15-26 15zM176 120l26-15 26 15-26 15z"/>
+            </g>
+          </g>
+          <g class="floating-cube" transform="translate(327 48)">
+            <path d="m0 16 16-9 16 9-16 9L0 16Z" fill="#9be4ff"/>
+            <path d="M0 16l16 9v18L0 34V16Z" fill="#3b6c8f"/>
+            <path d="m32 16-16 9v18l16-9V16Z" fill="#244963"/>
+          </g>
+          <g class="floating-cube floating-cube-delay" transform="translate(44 58)">
+            <path d="m0 12 12-7 12 7-12 7-12-7Z" fill="#9be4ff" opacity=".8"/>
+            <path d="M0 12l12 7v14L0 26V12Z" fill="#3b6c8f"/>
+            <path d="m24 12-12 7v14l12-7V12Z" fill="#244963"/>
+          </g>
+        </svg>
+        <div class="visual-caption visual-caption-top">
+          <span>В таблице</span>
+          <strong data-active-count>416</strong>
+        </div>
+        <div class="visual-caption visual-caption-bottom">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Прямые ссылки на проекты</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats shell" aria-label="Статистика сборки">
+      <div class="stat-item">
+        <strong data-active-count>416</strong>
+        <span>строк в активном списке</span>
+      </div>
+      <div class="stat-item">
+        <strong data-source-stat="modrinth">—</strong>
+        <span>проектов на Modrinth</span>
+      </div>
+      <div class="stat-item">
+        <strong data-source-stat="curseforge">—</strong>
+        <span>проектов на CurseForge</span>
+      </div>
+      <div class="stat-item">
+        <strong data-source-stat="other">—</strong>
+        <span>GitHub и кастомных</span>
+      </div>
+    </section>
+
+    <section class="catalog shell" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="catalog-title">Индекс модов</h2>
+          <p>Моды разбиты на тематические категории. Ищи по названию или версии, выбирай раздел и фильтруй по источнику.</p>
+        </div>
+        <p class="results-status" id="resultsStatus" role="status" aria-live="polite">Загрузка списка…</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="toolbar-main">
+          <label class="search-field" for="searchInput">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <span class="sr-only">Поиск по названию или версии</span>
+            <input id="searchInput" type="search" placeholder="Название мода или версия…" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <button class="search-clear" id="clearSearch" type="button" aria-label="Очистить поиск" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>
+            </button>
+          </label>
+
+          <label class="select-field">
+            <span class="sr-only">Сортировка</span>
+            <select id="sortSelect">
+              <option value="alpha">По алфавиту</option>
+              <option value="number">По номеру в списке</option>
+              <option value="version">По версии</option>
+            </select>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </label>
+        </div>
+
+        <div class="toolbar-sub">
+          <div class="filter-pills" role="group" aria-label="Фильтр по источнику">
+            <button class="filter-pill is-active" type="button" data-source="all" aria-pressed="true">Все <span data-filter-count="all">0</span></button>
+            <button class="filter-pill" type="button" data-source="modrinth" aria-pressed="false">Modrinth <span data-filter-count="modrinth">0</span></button>
+            <button class="filter-pill" type="button" data-source="curseforge" aria-pressed="false">CurseForge <span data-filter-count="curseforge">0</span></button>
+            <button class="filter-pill" type="button" data-source="github" aria-pressed="false">GitHub <span data-filter-count="github">0</span></button>
+            <button class="filter-pill" type="button" data-source="custom" aria-pressed="false">Кастомные <span data-filter-count="custom">0</span></button>
+          </div>
+
+          <div class="toolbar-tools">
+            <button class="tool-button" id="shareButton" type="button" title="Скопировать ссылку с текущими фильтрами">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1-1"/></svg>
+              <span>Ссылка</span>
+            </button>
+            <button class="tool-button" id="exportButton" type="button" title="Скачать текущую выборку в CSV" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+              <span>CSV</span>
+            </button>
+            <div class="view-switch" role="group" aria-label="Вид списка">
+              <button class="is-active" type="button" data-view="cards" aria-pressed="true" aria-label="Плиткой" title="Плиткой">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+              </button>
+              <button type="button" data-view="list" aria-pressed="false" aria-label="Компактным списком" title="Компактным списком">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".8"/><circle cx="4.5" cy="12" r=".8"/><circle cx="4.5" cy="18" r=".8"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="loading-state" id="loadingState" aria-label="Загрузка списка модов">
+        <span class="loader" aria-hidden="true"></span>
+        <p>Читаем <code>MOD_LIST.md</code> и категории…</p>
+      </div>
+
+      <div class="empty-state" id="errorState" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 8v5m0 3.5v.5M10.3 4.6 3.2 17a2 2 0 0 0 1.7 3h14.2a2 2 0 0 0 1.7-3L13.7 4.6a2 2 0 0 0-3.4 0Z"/></svg>
+        </div>
+        <h3>Не удалось загрузить список</h3>
+        <p id="errorMessage">Проверь, что файл MOD_LIST.md лежит в корне сайта.</p>
+        <button class="button button-primary" id="retryButton" type="button">Повторить</button>
+      </div>
+
+      <div class="catalog-layout" id="catalogLayout" hidden>
+        <aside class="category-sidebar" aria-label="Навигация по категориям">
+          <div class="category-sidebar-head">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+            <strong>Категории</strong>
+          </div>
+
+          <label class="category-mobile-field" for="categoryMobileSelect">
+            <span class="sr-only">Выбрать категорию</span>
+            <select id="categoryMobileSelect"></select>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </label>
+
+          <nav class="category-nav" id="categoryNav" aria-label="Категории модов"></nav>
+          <p class="category-sidebar-note">Категории основаны на тегах Modrinth и проверены по назначению модов. Новые строки из MOD_LIST.md распределяются автоматически.</p>
+        </aside>
+
+        <div class="results-column">
+          <div class="active-category-banner" id="activeCategoryBanner" hidden>
+            <span>Раздел: <strong id="activeCategoryName"></strong></span>
+            <button type="button" id="clearCategoryTop">Все категории</button>
+          </div>
+
+          <div class="category-results" id="results" aria-busy="true"></div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5M8 10.5h5"/></svg>
+            </div>
+            <h3 id="emptyTitle">Такого мода не нашлось</h3>
+            <p id="emptyText">Попробуй сократить запрос или сбросить выбранный источник.</p>
+            <button class="button button-primary" id="resetFilters" type="button">Сбросить фильтры</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="source-note shell" aria-label="Примечание об источнике данных">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></svg>
+      <p id="sourceNote">Данные загружаются непосредственно из файла <a href="./MOD_LIST.md" target="_blank" rel="noopener noreferrer">MOD_LIST.md</a>.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>MOD MANIFEST · данные синхронизируются с <code>MOD_LIST.md</code></p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript-note">Для поиска и фильтров нужен JavaScript. Исходный список доступен в файле <a href="./MOD_LIST.md">MOD_LIST.md</a>.</div>
+  </noscript>
+</body>
+</html>
